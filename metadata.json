@@ -1,0 +1,7 @@
+{
+  "name": "StyleSwap AI",
+  "description": "A cutting-edge virtual outfit try-on experience using Gemini's advanced image-to-image capabilities. Upload your photo and a garment to see your new look instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
